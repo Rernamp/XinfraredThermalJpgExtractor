@@ -346,6 +346,7 @@ class ImagePointMarker:
             
         file_path = filedialog.asksaveasfilename(
             defaultextension=".csv",
+            initialfile=os.path.splitext(os.path.basename(self.image_path))[0],
             filetypes=[("CSV files", "*.csv"), ("All files", "*.*")]
         )
         
