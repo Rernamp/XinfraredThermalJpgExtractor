@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "cv>=1.0.0",
+    "imageio>=2.37.2",
     "matplotlib>=3.10.8",
     "opencv-python>=4.13.0.90",
     "pandas>=3.0.0",
