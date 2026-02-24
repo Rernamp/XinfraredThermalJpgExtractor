@@ -92,10 +92,10 @@ def main():
         })
         
         # print(f"Point ID {point["Point_ID"]} X Y {point_x} {point_y} Temperature {temperature}")
-        image_with_text = cv2.putText(image_with_text, f"{temperature:.2f}", (point_x, point_y), cv2.FONT_HERSHEY_SIMPLEX, 0.5, text_color, 1)
+        image_with_text = cv2.putText(image_with_text, f"{temperature:.2f}", (point_x, point_y), cv2.FONT_HERSHEY_SIMPLEX, 0.7, text_color, 1)
         image_with_text = cv2.circle(image_with_text, (point_x, point_y), 2, (0, 255, 0))
 
-    image_with_text = cv2.putText(image_with_text, f"{file_name}", (0, image_with_text.shape[0] - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.4, (0, 255, 0), 1)
+    image_with_text = cv2.putText(image_with_text, f"{file_name}", (0, image_with_text.shape[0] - 10), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (0, 255, 0), 1)
 
     
     cv2.imwrite(os.path.join(result_folder, file_name), image_with_text)
